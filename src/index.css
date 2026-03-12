@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+  --color-earth-50: #fdf8f0;
+  --color-earth-100: #f5e6d0;
+  --color-earth-200: #e8d0a8;
+  --color-earth-300: #d4b07a;
+  --color-earth-400: #c49455;
+  --color-earth-500: #a67a3c;
+  --color-earth-600: #8b6530;
+  --color-earth-700: #6f5028;
+  --color-earth-800: #5a4122;
+  --color-earth-900: #4a361d;
+  --color-harvest-50: #fff8ed;
+  --color-harvest-100: #ffefd4;
+  --color-harvest-200: #ffdba8;
+  --color-harvest-300: #ffc170;
+  --color-harvest-400: #ff9e36;
+  --color-harvest-500: #ff830f;
+  --color-harvest-600: #f06806;
+  --color-harvest-700: #c74e07;
+  --color-harvest-800: #9e3e0e;
+  --color-harvest-900: #7f350f;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f8faf5;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f0fdf4;
+}
+::-webkit-scrollbar-thumb {
+  background: #86efac;
+  border-radius: 3px;
+}
